@@ -8,6 +8,15 @@ I'm an independent developer focused on building practical software and creating
 
 ## Featured work
 
+### [LUMÉ HOME — Live website](https://rasulbek-dev.github.io/lume-home/)
+
+A premium, bilingual furniture showroom concept for the ELLIOT portfolio. Interactive product catalogue, filters, galleries and a custom pricing calculator. A fictional demonstration, not a real retailer.
+
+[**View live demo ↗**](https://rasulbek-dev.github.io/lume-home/) · [Source code](https://github.com/Rasulbek-Dev/lume-home)
+
+`React` · `TypeScript` · `Vite` · `GitHub Pages`
+
+
 <table>
 <tr>
 <td width="52%" valign="top">
